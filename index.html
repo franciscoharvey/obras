@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Francisco Harvey — Sonido</title>
+
+  <!-- Google Font: Cairo Play -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo+Play:wght@200..1000&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html, body {
+      width: 100%;
+      height: 100%;
+      background-color: #000000;
+      font-family: "Cairo Play", sans-serif;
+      overflow: hidden;
+    }
+
+    /* Fullscreen centered background video */
+    .video-bg {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      object-position: top center; /* Removes any top gap on tall phone screens */
+      transform-origin: top center;
+      transform: scale(2);
+      background-color: #000000;
+      z-index: 0;
+      pointer-events: none;
+    }
+
+    /* Centered overlay with all text and links */
+    .overlay {
+      position: relative;
+      z-index: 1;
+      width: 100%;
+      height: 100dvh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-evenly;
+      padding: 10vh 20px 12vh;
+      mix-blend-mode: difference;
+    }
+
+    /* Name block (No box contour) */
+    .name-block {
+      text-align: center;
+      color: #ffffff;
+      font-size: 22px;
+      font-weight: 200;
+      letter-spacing: 0.16em;
+      line-height: 1.4;
+      text-transform: uppercase;
+      user-select: none;
+    }
+
+    /* Navigation links (Left + bottom rounded white border) */
+    .nav-link {
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 200;
+      letter-spacing: 0.14em;
+      line-height: 1.45;
+      text-transform: uppercase;
+      text-align: center;
+      border-top: none;
+      border-right: none;
+      border-left: 5px solid #ffffff;
+      border-bottom: 5px solid #ffffff;
+      border-radius: 14px;
+      padding: 10px 18px;
+      transition: opacity 0.2s ease;
+    }
+
+    .nav-link:hover {
+      opacity: 0.6;
+    }
+
+    /* Social icons (No box contour) */
+    .socials {
+      display: flex;
+      gap: 24px;
+      align-items: center;
+      justify-content: center;
+      margin-top: 6px;
+    }
+
+    .socials a {
+      color: #ffffff;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: opacity 0.2s ease;
+    }
+
+    .socials a:hover {
+      opacity: 0.6;
+    }
+
+    .socials svg {
+      width: 24px;
+      height: 24px;
+      fill: currentColor;
+    }
+
+    @media (min-width: 768px) {
+      .name-block {
+        font-size: 26px;
+      }
+      .nav-link {
+        font-size: 15px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Background Video -->
+  <video class="video-bg" autoplay muted loop playsinline>
+    <source src="bg.mp4" type="video/mp4" />
+  </video>
+
+  <!-- Clickable Links Overlay -->
+  <main class="overlay">
+
+    <!-- 1. Name -->
+    <div class="name-block" style="transform: translate(0px, -20px);">
+      FRANCISCO<br>HARVEY
+    </div>
+
+    <!-- 2. Dawless Minimal -->
+    <a class="nav-link" style="transform: translate(0px, 10px);" href="https://www.youtube.com/watch?v=0Iea5D3JLjY" target="_blank" rel="noopener noreferrer">
+      DAWLESS<br>MINIMAL
+    </a>
+
+    <!-- 3. Video Instalacion 4 Canales -->
+    <a class="nav-link" style="transform: translate(0px, 10px);" href="https://www.youtube.com/watch?v=M3cYnhhvja0" target="_blank" rel="noopener noreferrer">
+      VIDEO<br>INSTALACION<br>4 CANALES
+    </a>
+
+    <!-- 4. Instalacion Sonora -->
+    <a class="nav-link" style="transform: translate(0px, 10px);" href="https://www.youtube.com/watch?v=AcqMTPx3b8Q" target="_blank" rel="noopener noreferrer">
+      INSTALACION<br>SONORA
+    </a>
+
+    <!-- 5. Corto -->
+    <a class="nav-link" style="transform: translate(0px, 10px);" href="https://www.youtube.com/watch?v=FYwEy6Fux3g" target="_blank" rel="noopener noreferrer">
+      CORTO
+    </a>
+
+    <!-- 6. Social Icons -->
+    <div class="socials" style="transform: translate(0px, 10px);">
+      <!-- Instagram -->
+      <a href="https://www.instagram.com/franciscoharvey_?fqnt=emx6aHM1ODAyMDcx&utm_source=qr" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+        <svg viewBox="0 0 24 24">
+          <path d="M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2zm0 1.8A3.95 3.95 0 0 0 3.8 7.75v8.5a3.95 3.95 0 0 0 3.95 3.95h8.5a3.95 3.95 0 0 0 3.95-3.95v-8.5a3.95 3.95 0 0 0-3.95-3.95h-8.5zM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 1.8a3.2 3.2 0 1 0 0 6.4 3.2 3.2 0 0 0 0-6.4zm5.25-2.3a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5z"/>
+        </svg>
+      </a>
+
+      <!-- Tidal -->
+      <a href="https://tidal.com/artist/48293107/u" target="_blank" rel="noopener noreferrer" aria-label="Tidal">
+        <svg viewBox="0 0 24 24">
+          <path d="M12 5.5 8.5 9 5 5.5 1.5 9 5 12.5 8.5 9 12 12.5 8.5 16 12 19.5 15.5 16 12 12.5 15.5 9 19 12.5 22.5 9 19 5.5 15.5 9 12 5.5z"/>
+        </svg>
+      </a>
+    </div>
+
+  </main>
+
+</body>
+</html>
